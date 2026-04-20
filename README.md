@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hey, I'm Alex 👋
 
-<!--
-**alex-burov-13/alex-burov-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solo dev. Currently building [Kondukt](https://kondukt.dev) — an open-source dev toolkit for the Model Context Protocol. Think Postman for MCP.
 
-Here are some ideas to get you started:
+### 🛠️ What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[kondukt-dev/core](https://github.com/kondukt-dev/core)** — test, validate, debug, and scaffold MCP servers (CLI + SDK + MCP server)
+- **[app.kondukt.dev](https://app.kondukt.dev)** — visual MCP DevTools dashboard (WIP)
+
+### 💻 Stack
+
+Java Backend · Vibe Coding · Startups
+
+### 📫 Find me
+
+- X/Twitter: [@alexburovmain](https://x.com/alexburovmain)
+- Web: [kondukt.dev](https://kondukt.dev)
+
+---
+
+<sub>Also: powerlifter and occasional rap producer. The three hobbies make more sense than they sound.</sub>
