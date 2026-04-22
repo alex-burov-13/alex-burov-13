@@ -13,7 +13,7 @@ Java Backend · Vibe Coding · Startups
 
 ### 📫 Find me
 
-- X/Twitter: [@alexburovmain](https://x.com/alexburovmain)
+- X/Twitter: [@AlexBurovMain](https://x.com/AlexBurovMain)
 - Web: [kondukt.dev](https://kondukt.dev)
 
 ---
